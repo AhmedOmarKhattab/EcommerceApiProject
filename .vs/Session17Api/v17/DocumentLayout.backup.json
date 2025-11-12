@@ -1,0 +1,1477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CourseSessions\\Session21\\GraduationProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251112014246_EditProductTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20251112014246_EditProductTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\extensions\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:extensions\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\productdtos\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\productdtos\\productresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\productdtos\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\productdtos\\productrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\errorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\errorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\extensions\\updatedatabaseextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:extensions\\updatedatabaseextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\extensions\\appusersandrolesseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:extensions\\appusersandrolesseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\extensions\\applymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:extensions\\applymigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\extensions\\validationerrorresponseextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:extensions\\validationerrorresponseextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\errors\\apiexceptionerrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:errors\\apiexceptionerrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\errors\\apivalidationerrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:errors\\apivalidationerrorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\orderdtos\\orderitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\orderdtos\\orderitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\cartdtos\\cartdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\cartdtos\\cartdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\orderdtos\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\orderdtos\\orderresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\specparams\\orderspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:specparams\\orderspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\specparams\\productspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:specparams\\productspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\orderdtos\\updatedeliverystatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\orderdtos\\updatedeliverystatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\enums\\deliverystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:enums\\deliverystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\orderdtos\\updatepaymentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\orderdtos\\updatepaymentstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\orderdtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\orderdtos\\orderrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111190116_EditrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20251111190116_EditrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185703_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20251111185703_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185552_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20251111185552_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\ecommercecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\ecommercecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185446_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20251111185446_AddOrderTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\cartdtos\\updateitemquantitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\cartdtos\\updateitemquantitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\cartdtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\cartdtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\helpers\\cachedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:helpers\\cachedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\responsecacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\responsecacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\iresponsecacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\iresponsecacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\mappingprpfiles\\addprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:mappingprpfiles\\addprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\specparams\\userspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:specparams\\userspecparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\helpers\\documentsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:helpers\\documentsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\productdtos\\productattachmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\productdtos\\productattachmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\productdtos\\productattachmentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\productdtos\\productattachmentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\productattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\productattachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\migrations\\20251107204535_addpoductattachmentstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\migrations\\20251107204535_addpoductattachmentstable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\migrations\\apptestcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\migrations\\apptestcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\migrations\\20251107203955_addproductsandcateogriestable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\migrations\\20251107203955_addproductsandcateogriestable.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\modelconfigrations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\modelconfigrations\\productconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\categorydtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\categorydtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\categorydtos\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\categorydtos\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\migrations\\20251107204535_addpoductattachmentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\migrations\\20251107204535_addpoductattachmentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dataaccess\\migrations\\20251107203955_addproductsandcateogriestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dataaccess\\migrations\\20251107203955_addproductsandcateogriestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\newroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\newroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\helpers\\emails\\forgetpasswordemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:helpers\\emails\\forgetpasswordemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\checkemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\checkemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\helpers\\emails\\confirmemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:helpers\\emails\\confirmemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\helpers\\emails\\iemailstructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:helpers\\emails\\iemailstructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\confirmemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\confirmemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\dtos\\identitydtos\\userdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:dtos\\identitydtos\\userdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|d:\\coursesessions\\session21\\graduationproject\\iservices\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3DA58AE-5136-45EA-9B37-62F37BC71975}|GraduationProject.csproj|solutionrelative:iservices\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251112014246_EditProductTable.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251112014246_EditProductTable.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251112014246_EditProductTable.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251112014246_EditProductTable.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251112014246_EditProductTable.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T01:42:46.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwHYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:52:26.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:14:32.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductResponseDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductResponseDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductResponseDto.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos\\ProductResponseDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:12:07.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\OrderService.cs",
+              "RelativeToolTip": "Services\\OrderService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAywDIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:16:20.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\appsettings.json*",
+              "RelativeToolTip": "appsettings.json*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-15T23:22:16.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRequestDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductRequestDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductRequestDto.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos\\ProductRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:10:18.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataSeeding.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\DataSeeding.cs",
+              "RelativeDocumentMoniker": "Extensions\\DataSeeding.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\DataSeeding.cs",
+              "RelativeToolTip": "Extensions\\DataSeeding.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAywCkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:11:07.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwGAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:35:39.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorsController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\ErrorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ErrorsController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\ErrorsController.cs",
+              "RelativeToolTip": "Controllers\\ErrorsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:08:19.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAA5wD0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:52:57.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\MiddleWares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "MiddleWares\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\MiddleWares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "MiddleWares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:27:51.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\CartsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartsController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\CartsController.cs",
+              "RelativeToolTip": "Controllers\\CartsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwBcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:44:16.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAzwDYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T21:23:46.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwCsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:59:59.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateDatabaseExtension.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\UpdateDatabaseExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\UpdateDatabaseExtension.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\UpdateDatabaseExtension.cs",
+              "RelativeToolTip": "Extensions\\UpdateDatabaseExtension.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:12:18.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppUsersAndRolesSeeding.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\AppUsersAndRolesSeeding.cs",
+              "RelativeDocumentMoniker": "Extensions\\AppUsersAndRolesSeeding.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\AppUsersAndRolesSeeding.cs",
+              "RelativeToolTip": "Extensions\\AppUsersAndRolesSeeding.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:10:25.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplyMigration.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\ApplyMigration.cs",
+              "RelativeDocumentMoniker": "Extensions\\ApplyMigration.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\ApplyMigration.cs",
+              "RelativeToolTip": "Extensions\\ApplyMigration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA6wAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:13:59.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApiExceptionErrorResponse.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Errors\\ApiExceptionErrorResponse.cs",
+              "RelativeDocumentMoniker": "Errors\\ApiExceptionErrorResponse.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Errors\\ApiExceptionErrorResponse.cs",
+              "RelativeToolTip": "Errors\\ApiExceptionErrorResponse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:40:55.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ValidationErrorResponseExtension.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\ValidationErrorResponseExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\ValidationErrorResponseExtension.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Extensions\\ValidationErrorResponseExtension.cs",
+              "RelativeToolTip": "Extensions\\ValidationErrorResponseExtension.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:12:59.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Response\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Response\\ApiResponse.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Response\\ApiResponse.cs",
+              "RelativeToolTip": "Response\\ApiResponse.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwBgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:40:04.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApiValidationErrorResponse.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Errors\\ApiValidationErrorResponse.cs",
+              "RelativeDocumentMoniker": "Errors\\ApiValidationErrorResponse.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Errors\\ApiValidationErrorResponse.cs",
+              "RelativeToolTip": "Errors\\ApiValidationErrorResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:41:13.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Services\\CartService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\CartService.cs",
+              "RelativeToolTip": "Services\\CartService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:27:55.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAcwI0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:32:34.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ICartService.cs",
+              "RelativeDocumentMoniker": "IServices\\ICartService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ICartService.cs",
+              "RelativeToolTip": "IServices\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:26:32.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IOrderService.cs",
+              "RelativeDocumentMoniker": "IServices\\IOrderService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IOrderService.cs",
+              "RelativeToolTip": "IServices\\IOrderService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA6wA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:09:11.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemResponseDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderItemResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\OrderDtos\\OrderItemResponseDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderItemResponseDto.cs",
+              "RelativeToolTip": "Dtos\\OrderDtos\\OrderItemResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:26:07.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:25:10.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CartDetailsDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\CartDetailsDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CartDtos\\CartDetailsDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\CartDetailsDto.cs",
+              "RelativeToolTip": "Dtos\\CartDtos\\CartDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:24:36.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:21:31.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwA8AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:38:58.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrderResponseDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\OrderDtos\\OrderResponseDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderResponseDto.cs",
+              "RelativeToolTip": "Dtos\\OrderDtos\\OrderResponseDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:25:23.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA6wBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:33:49.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:52:29.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OrderSpecParams.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\OrderSpecParams.cs",
+              "RelativeDocumentMoniker": "SpecParams\\OrderSpecParams.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\OrderSpecParams.cs",
+              "RelativeToolTip": "SpecParams\\OrderSpecParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:13:49.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateDeliveryStatusDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\UpdateDeliveryStatusDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\OrderDtos\\UpdateDeliveryStatusDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\UpdateDeliveryStatusDto.cs",
+              "RelativeToolTip": "Dtos\\OrderDtos\\UpdateDeliveryStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:10:54.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UpdatePaymentStatusDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\UpdatePaymentStatusDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\OrderDtos\\UpdatePaymentStatusDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\UpdatePaymentStatusDto.cs",
+              "RelativeToolTip": "Dtos\\OrderDtos\\UpdatePaymentStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:10:25.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderRequestDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\OrderDtos\\OrderRequestDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\OrderDtos\\OrderRequestDto.cs",
+              "RelativeToolTip": "Dtos\\OrderDtos\\OrderRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:00:18.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductSpecParams.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\ProductSpecParams.cs",
+              "RelativeDocumentMoniker": "SpecParams\\ProductSpecParams.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\ProductSpecParams.cs",
+              "RelativeToolTip": "SpecParams\\ProductSpecParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:44:15.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251111190116_EditrderTables.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111190116_EditrderTables.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251111190116_EditrderTables.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111190116_EditrderTables.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251111190116_EditrderTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T19:01:16.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DeliveryStatus.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Enums\\DeliveryStatus.cs",
+              "RelativeDocumentMoniker": "Enums\\DeliveryStatus.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Enums\\DeliveryStatus.cs",
+              "RelativeToolTip": "Enums\\DeliveryStatus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:48:17.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251111185703_AddOrderTables.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185703_AddOrderTables.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251111185703_AddOrderTables.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185703_AddOrderTables.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251111185703_AddOrderTables.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:57:03.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20251111185552_AddOrderTables.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185552_AddOrderTables.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251111185552_AddOrderTables.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185552_AddOrderTables.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251111185552_AddOrderTables.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:55:52.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251111185446_AddOrderTables.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185446_AddOrderTables.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251111185446_AddOrderTables.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251111185446_AddOrderTables.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251111185446_AddOrderTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:54:46.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "Enums\\PaymentStatus.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T18:48:29.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EcommerceContext.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\EcommerceContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\EcommerceContext.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\EcommerceContext.cs",
+              "RelativeToolTip": "DataAccess\\EcommerceContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwBoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:08:44.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UpdateItemQuantityDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\UpdateItemQuantityDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CartDtos\\UpdateItemQuantityDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\UpdateItemQuantityDto.cs",
+              "RelativeToolTip": "Dtos\\CartDtos\\UpdateItemQuantityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:25:02.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:25:19.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CartDtos\\CartItemDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CartDtos\\CartItemDto.cs",
+              "RelativeToolTip": "Dtos\\CartDtos\\CartItemDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:24:55.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAABAwEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:31:54.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ResponseCacheService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\ResponseCacheService.cs",
+              "RelativeDocumentMoniker": "Services\\ResponseCacheService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\ResponseCacheService.cs",
+              "RelativeToolTip": "Services\\ResponseCacheService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:49:24.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CachedAttribute.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\CachedAttribute.cs",
+              "RelativeDocumentMoniker": "Helpers\\CachedAttribute.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\CachedAttribute.cs",
+              "RelativeToolTip": "Helpers\\CachedAttribute.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:48:56.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IResponseCacheService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IResponseCacheService.cs",
+              "RelativeDocumentMoniker": "IServices\\IResponseCacheService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IResponseCacheService.cs",
+              "RelativeToolTip": "IServices\\IResponseCacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:49:12.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AddProfiles.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\MappingPrpfiles\\AddProfiles.cs",
+              "RelativeDocumentMoniker": "MappingPrpfiles\\AddProfiles.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\MappingPrpfiles\\AddProfiles.cs",
+              "RelativeToolTip": "MappingPrpfiles\\AddProfiles.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:16:45.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IProductService.cs",
+              "RelativeDocumentMoniker": "IServices\\IProductService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IProductService.cs",
+              "RelativeToolTip": "IServices\\IProductService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:01:18.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\Pagination.cs",
+              "RelativeDocumentMoniker": "Dtos\\Pagination.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\Pagination.cs",
+              "RelativeToolTip": "Dtos\\Pagination.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA6wAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:52.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\TokenService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Services\\TokenService.cs",
+              "RelativeToolTip": "Services\\TokenService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwCQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:18:28.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UserSpecParams.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\UserSpecParams.cs",
+              "RelativeDocumentMoniker": "SpecParams\\UserSpecParams.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\SpecParams\\UserSpecParams.cs",
+              "RelativeToolTip": "SpecParams\\UserSpecParams.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:36:20.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DocumentSettings.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\DocumentSettings.cs",
+              "RelativeDocumentMoniker": "Helpers\\DocumentSettings.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\DocumentSettings.cs",
+              "RelativeToolTip": "Helpers\\DocumentSettings.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:41:52.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ProductAttachmentResponseDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductAttachmentResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductAttachmentResponseDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductAttachmentResponseDto.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos\\ProductAttachmentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:49:48.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ProductAttachmentRequestDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductAttachmentRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos\\ProductAttachmentRequestDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\ProductDtos\\ProductAttachmentRequestDto.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos\\ProductAttachmentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:49:05.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20251107204535_AddPoductAttachmentsTable.Designer.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.Designer.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.Designer.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.Designer.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.Designer.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:05:57.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "IServices\\ICategoryService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ICategoryService.cs",
+              "RelativeToolTip": "IServices\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:15:57.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ProductAttachment.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\ProductAttachment.cs",
+              "RelativeDocumentMoniker": "Models\\ProductAttachment.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\ProductAttachment.cs",
+              "RelativeToolTip": "Models\\ProductAttachment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:42:40.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20251107203955_AddProductsAndCateogriesTable.Designer.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.Designer.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.Designer.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.Designer.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.Designer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAywA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:05:33.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AppTestContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\AppTestContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\AppTestContextModelSnapshot.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\AppTestContextModelSnapshot.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\AppTestContextModelSnapshot.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:05:44.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IEmailService.cs",
+              "RelativeDocumentMoniker": "IServices\\IEmailService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\IEmailService.cs",
+              "RelativeToolTip": "IServices\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:43:08.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProductConfig.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\ModelConfigrations\\ProductConfig.cs",
+              "RelativeDocumentMoniker": "DataAccess\\ModelConfigrations\\ProductConfig.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\ModelConfigrations\\ProductConfig.cs",
+              "RelativeToolTip": "DataAccess\\ModelConfigrations\\ProductConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:28:01.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CategoryResponseDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CategoryDtos\\CategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryResponseDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CategoryDtos\\CategoryResponseDto.cs",
+              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryResponseDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA6wAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:14:26.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CategoryRequestDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CategoryDtos\\CategoryRequestDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\CategoryDtos\\CategoryRequestDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\CategoryDtos\\CategoryRequestDto.cs",
+              "RelativeToolTip": "Dtos\\CategoryDtos\\CategoryRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:13:40.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20251107204535_AddPoductAttachmentsTable.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251107204535_AddPoductAttachmentsTable.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:45:35.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:32:36.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "20251107203955_AddProductsAndCateogriesTable.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20251107203955_AddProductsAndCateogriesTable.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T20:39:55.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "NewRoleDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\NewRoleDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\NewRoleDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\NewRoleDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\NewRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:35:21.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\ChangePasswordDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ChangePasswordDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:16.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ForgetPasswordEmail.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\ForgetPasswordEmail.cs",
+              "RelativeDocumentMoniker": "Helpers\\Emails\\ForgetPasswordEmail.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\ForgetPasswordEmail.cs",
+              "RelativeToolTip": "Helpers\\Emails\\ForgetPasswordEmail.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA2wAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:35:11.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\ResetPasswordDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ResetPasswordDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBTwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:39.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CheckEmailDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\CheckEmailDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\CheckEmailDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\CheckEmailDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\CheckEmailDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAASwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:28.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "ConfirmEmail.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\ConfirmEmail.cs",
+              "RelativeDocumentMoniker": "Helpers\\Emails\\ConfirmEmail.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\ConfirmEmail.cs",
+              "RelativeToolTip": "Helpers\\Emails\\ConfirmEmail.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:34:59.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "IEmailStructure.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\IEmailStructure.cs",
+              "RelativeDocumentMoniker": "Helpers\\Emails\\IEmailStructure.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Helpers\\Emails\\IEmailStructure.cs",
+              "RelativeToolTip": "Helpers\\Emails\\IEmailStructure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBTwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:35:16.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ConfirmEmailDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ConfirmEmailDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\ConfirmEmailDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\ConfirmEmailDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\ConfirmEmailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:32.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\LoginDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\LoginDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:35.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\UserRegisterDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserRegisterDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA8wBoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:46.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\UserUpdateDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserUpdateDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\UserUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:49.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "UserDetailsDto.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserDetailsDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\IdentityDtos\\UserDetailsDto.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\Dtos\\IdentityDtos\\UserDetailsDto.cs",
+              "RelativeToolTip": "Dtos\\IdentityDtos\\UserDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:38:43.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ITokenService.cs",
+              "RelativeDocumentMoniker": "IServices\\ITokenService.cs",
+              "ToolTip": "D:\\CourseSessions\\Session21\\GraduationProject\\IServices\\ITokenService.cs",
+              "RelativeToolTip": "IServices\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:17:11.438Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
